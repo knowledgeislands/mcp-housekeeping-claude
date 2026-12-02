@@ -2,7 +2,7 @@
 
 These guides are for anyone who wants `mcp-housekeeping-claude` connected to their own MCP client, reporting on what Claude Desktop, Claude Code, and VSCode have accumulated on their machine. The server is local: it opens no network connection, performs no authentication, and runs with exactly the privileges of the user who launched it.
 
-Everything described here works at the default `read` access level, where the server registers only read-only tools and the deleting tools are not exposed to the model at all. When you want to delete something, the [operator guides](../operator/README.md) take over.
+Everything described here works at the default `read` access level, where the server registers only read-only tools and the deleting tools are not exposed to the model at all. When you want to delete something, the [operator guides](../operator/_index.md) take over.
 
 Read [Installation](installation.md) and then [Configuration](configuration.md) the first time. After that, come back to whichever guide matches the task in front of you.
 

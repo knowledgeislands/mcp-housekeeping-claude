@@ -6,15 +6,15 @@ Start with the audience you belong to.
 
 ## Using the server
 
-[User guides](user/README.md) are for anyone who wants this server answering questions about their own machine. They cover building it and connecting it to an MCP client, the environment variables that decide what it may do, what to ask it for day to day, and how to recover from the failures a first run produces. Everything in them works at the default `read` access level, where the server cannot delete anything.
+[User guides](user/_index.md) are for anyone who wants this server answering questions about their own machine. They cover building it and connecting it to an MCP client, the environment variables that decide what it may do, what to ask it for day to day, and how to recover from the failures a first run produces. Everything in them works at the default `read` access level, where the server cannot delete anything.
 
 ## Cleaning up with it
 
-[Operator guides](operator/README.md) are for anyone running the server at the `destructive` access level, where it deletes sessions, artifacts, memory files, reports, and whole VSCode workspace directories. They cover the safety model — what the server refuses, what it keeps, and what cannot be undone — the per-area cleanup procedures, and the daily audit that produces a written report. Read [the safety model](operator/safety-model.md) before the first deletion, not after it.
+[Operator guides](operator/_index.md) are for anyone running the server at the `destructive` access level, where it deletes sessions, artifacts, memory files, reports, and whole VSCode workspace directories. They cover the safety model — what the server refuses, what it keeps, and what cannot be undone — the per-area cleanup procedures, and the daily audit that produces a written report. Read [the safety model](operator/safety-model.md) before the first deletion, not after it.
 
 ## Changing the server
 
-[Developer guides](developer/README.md) are for anyone changing this repository. They cover running the server from source with the inspector and the test suite, and adding a tool so that it lands with the right annotations, the right path containment, and every place that tracks the tool surface updated in the same change.
+[Developer guides](developer/_index.md) are for anyone changing this repository. They cover running the server from source with the inspector and the test suite, and adding a tool so that it lands with the right annotations, the right path containment, and every place that tracks the tool surface updated in the same change.
 
 ## What lives elsewhere
 
