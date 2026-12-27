@@ -1,5 +1,8 @@
 # mcp-housekeeping-claude
 
+> [!WARNING]
+> **Retired and archived on 27 December 2026.** This MCP server is no longer maintained or installed: it was not called once in the thirty days before retirement, and the Knowledge Islands backpack skills no longer depend on it. The repository is archived read-only on GitHub and kept for reference only; it was never published to a package registry.
+
 [![CI](https://github.com/knowledgeislands/mcp-housekeeping-claude/actions/workflows/ci.yml/badge.svg)](https://github.com/knowledgeislands/mcp-housekeeping-claude/actions/workflows/ci.yml) [![npm version](https://img.shields.io/npm/v/@knowledgeislands/mcp-housekeeping-claude.svg)](https://www.npmjs.com/package/@knowledgeislands/mcp-housekeeping-claude) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 
 An MCP (Model Context Protocol) server for housekeeping the three filesystem areas where Claude apps accumulate state on macOS: **Claude Desktop / Cowork sessions**, **Claude Code** (`~/.claude/`), and **VSCode chat sessions**. Each audit step is a dedicated tool; the agent orchestrates the checks and writes a markdown report.
